@@ -12,13 +12,13 @@ android-target-sdk = "35"
 
 android-ndk = "29.0.14206865"
 
-android-gradle-plugin = "9.5.0"
+android-gradle-plugin = "9.5.3"
 
 android-tools-desugar_jdk_libs = "2.1.5"
 
 androidx-annotation = "1.11.0"
 
-androidx-camera = "1.6.1"
+androidx-camera = "1.7.0"
 
 androidx-activity = "1.13.0"
 
@@ -36,7 +36,7 @@ androidx-test-rules = "1.7.0"
 
 detekt = "1.23.8"
 
-dokka = "2.2.0"
+dokka = "2.3.0"
 
 kotlin = "2.4.21"
 
